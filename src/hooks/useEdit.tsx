@@ -23,7 +23,10 @@ const useEdit = () => {
     setFormData((prevState) => ({
       ...prevState,
       [field]: {
-        ...prevState[field],
+        ...(prevState[field as keyof typeof prevState] as Record<
+          string,
+          unknown
+        >),
         [nestedField]: e.target.value,
       },
     }));

@@ -2,7 +2,7 @@ export type TLayoutProps = {
   children: ReactNode | ReactNode[];
 };
 
-type Experience = {
+export type Experience = {
   position: string;
   company: string;
   time: string;
@@ -12,6 +12,8 @@ type Experience = {
   url: string;
   aptitudes: string[];
 };
+
+export type TExperience = Experience;
 
 interface Contact {
   phone: { name: string; url: string };

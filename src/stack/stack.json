@@ -1,0 +1,101 @@
+{
+  "specialty": "Stack Tecnológico",
+  "categories": [
+    {
+      "title": "Lenguajes",
+      "items": [
+        { "name": "TypeScript", "icon": "typescript" },
+        { "name": "JavaScript", "icon": "javascript" },
+        { "name": "Go", "icon": "go" },
+        { "name": "Python", "icon": "python" },
+        { "name": "SQL", "icon": "sql" },
+        { "name": "HTML5", "icon": "html5" },
+        { "name": "CSS3", "icon": "css" }
+      ]
+    },
+    {
+      "title": "Frontend Web",
+      "items": [
+        { "name": "React", "icon": "react" },
+        { "name": "Next.js", "icon": "nextjs" },
+        { "name": "Vite", "icon": "vite" },
+        { "name": "Astro", "icon": "astro" },
+        { "name": "React Router", "icon": "reactrouter" },
+        { "name": "TanStack Query", "icon": "tanstack" },
+        { "name": "React Hook Form", "icon": "reacthookform" },
+        { "name": "Zod", "icon": "zod" },
+        { "name": "Tailwind CSS", "icon": "tailwind" },
+        { "name": "shadcn/ui", "icon": "shadcn" },
+        { "name": "Radix UI", "icon": "radix" },
+        { "name": "Material UI", "icon": "mui" },
+        { "name": "Recharts", "icon": "chart" },
+        { "name": "Framer Motion", "icon": "framer" }
+      ]
+    },
+    {
+      "title": "Mobile",
+      "items": [
+        { "name": "React Native", "icon": "react" },
+        { "name": "Expo", "icon": "expo" },
+        { "name": "Expo Router", "icon": "expo" },
+        { "name": "Reanimated", "icon": "framer" },
+        { "name": "NativeWind", "icon": "tailwind" },
+        { "name": "SQLite", "icon": "sqlite" },
+        { "name": "OTA Updates", "icon": "expo" }
+      ]
+    },
+    {
+      "title": "Backend",
+      "items": [
+        { "name": "Node.js", "icon": "node" },
+        { "name": "NestJS", "icon": "nestjs" },
+        { "name": "Express", "icon": "express" },
+        { "name": "Hono", "icon": "hono" },
+        { "name": "tRPC", "icon": "trpc" },
+        { "name": "Prisma", "icon": "prisma" },
+        { "name": "Drizzle ORM", "icon": "drizzle" },
+        { "name": "RabbitMQ", "icon": "rabbitmq" },
+        { "name": "Socket.IO", "icon": "socketio" },
+        { "name": "Stripe", "icon": "stripe" },
+        { "name": "JWT / Passport", "icon": "jwt" }
+      ]
+    },
+    {
+      "title": "Bases de datos",
+      "items": [
+        { "name": "PostgreSQL", "icon": "postgres" },
+        { "name": "SQLite", "icon": "sqlite" },
+        { "name": "MongoDB", "icon": "mongodb" },
+        { "name": "Redis", "icon": "redis" }
+      ]
+    },
+    {
+      "title": "DevOps / Cloud",
+      "items": [
+        { "name": "Docker", "icon": "docker" },
+        { "name": "Turborepo", "icon": "turborepo" },
+        { "name": "pnpm", "icon": "pnpm" },
+        { "name": "Bun", "icon": "bun" },
+        { "name": "GitHub Actions", "icon": "githubactions" },
+        { "name": "Vercel", "icon": "vercel" },
+        { "name": "Supabase", "icon": "supabase" },
+        { "name": "MinIO", "icon": "minio" },
+        { "name": "Dokploy", "icon": "dokploy" }
+      ]
+    },
+    {
+      "title": "Testing y Calidad",
+      "items": [
+        { "name": "Vitest", "icon": "vitest" },
+        { "name": "Jest", "icon": "jest" },
+        { "name": "Supertest", "icon": "flask" },
+        { "name": "Testing Library", "icon": "testinglibrary" },
+        { "name": "Cypress", "icon": "cypress" },
+        { "name": "Playwright", "icon": "vial" },
+        { "name": "ESLint", "icon": "eslint" },
+        { "name": "Biome", "icon": "biome" },
+        { "name": "Prettier", "icon": "prettier" }
+      ]
+    }
+  ]
+}
