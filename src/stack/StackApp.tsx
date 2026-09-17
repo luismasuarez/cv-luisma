@@ -30,6 +30,13 @@ const StackApp = () => {
                 items={category.items}
               />
             ))}
+
+            <StackCategory
+              title={STACK.explored.title}
+              items={STACK.explored.items}
+              className="col-span-2"
+              muted
+            />
           </div>
         </main>
       </div>

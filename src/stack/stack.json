@@ -6,8 +6,6 @@
       "items": [
         { "name": "TypeScript", "icon": "typescript" },
         { "name": "JavaScript", "icon": "javascript" },
-        { "name": "Go", "icon": "go" },
-        { "name": "Python", "icon": "python" },
         { "name": "SQL", "icon": "sql" },
         { "name": "HTML5", "icon": "html5" },
         { "name": "CSS3", "icon": "css" }
@@ -17,7 +15,6 @@
       "title": "Frontend Web",
       "items": [
         { "name": "React", "icon": "react" },
-        { "name": "Next.js", "icon": "nextjs" },
         { "name": "Vite", "icon": "vite" },
         { "name": "Astro", "icon": "astro" },
         { "name": "React Router", "icon": "reactrouter" },
@@ -50,8 +47,6 @@
         { "name": "Node.js", "icon": "node" },
         { "name": "NestJS", "icon": "nestjs" },
         { "name": "Express", "icon": "express" },
-        { "name": "Hono", "icon": "hono" },
-        { "name": "tRPC", "icon": "trpc" },
         { "name": "Prisma", "icon": "prisma" },
         { "name": "Drizzle ORM", "icon": "drizzle" },
         { "name": "RabbitMQ", "icon": "rabbitmq" },
@@ -65,8 +60,7 @@
       "items": [
         { "name": "PostgreSQL", "icon": "postgres" },
         { "name": "SQLite", "icon": "sqlite" },
-        { "name": "MongoDB", "icon": "mongodb" },
-        { "name": "Redis", "icon": "redis" }
+        { "name": "MongoDB", "icon": "mongodb" }
       ]
     },
     {
@@ -75,10 +69,7 @@
         { "name": "Docker", "icon": "docker" },
         { "name": "Turborepo", "icon": "turborepo" },
         { "name": "pnpm", "icon": "pnpm" },
-        { "name": "Bun", "icon": "bun" },
         { "name": "GitHub Actions", "icon": "githubactions" },
-        { "name": "Vercel", "icon": "vercel" },
-        { "name": "Supabase", "icon": "supabase" },
         { "name": "MinIO", "icon": "minio" },
         { "name": "Dokploy", "icon": "dokploy" }
       ]
@@ -88,14 +79,28 @@
       "items": [
         { "name": "Vitest", "icon": "vitest" },
         { "name": "Jest", "icon": "jest" },
-        { "name": "Supertest", "icon": "flask" },
-        { "name": "Testing Library", "icon": "testinglibrary" },
-        { "name": "Cypress", "icon": "cypress" },
-        { "name": "Playwright", "icon": "vial" },
         { "name": "ESLint", "icon": "eslint" },
         { "name": "Biome", "icon": "biome" },
         { "name": "Prettier", "icon": "prettier" }
       ]
     }
-  ]
+  ],
+  "explored": {
+    "title": "He tocado / He visto",
+    "items": [
+      { "name": "Go", "icon": "go" },
+      { "name": "Python", "icon": "python" },
+      { "name": "Next.js", "icon": "nextjs" },
+      { "name": "Hono", "icon": "hono" },
+      { "name": "tRPC", "icon": "trpc" },
+      { "name": "Redis", "icon": "redis" },
+      { "name": "Bun", "icon": "bun" },
+      { "name": "Vercel", "icon": "vercel" },
+      { "name": "Supabase", "icon": "supabase" },
+      { "name": "Supertest", "icon": "testpipe" },
+      { "name": "Testing Library", "icon": "testinglibrary" },
+      { "name": "Cypress", "icon": "cypress" },
+      { "name": "Playwright", "icon": "vial" }
+    ]
+  }
 }

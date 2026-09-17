@@ -1,6 +1,6 @@
 import { LiaNodeJs } from "react-icons/lia";
+import { FaAws } from "react-icons/fa6";
 import {
-  SiAwsamplify,
   SiCypress,
   SiExpo,
   SiExpress,
@@ -30,7 +30,7 @@ const TechSection = () => {
       <AsideItem text="Tailwindcss" icon={<SiTailwindcss color="#fff" />} />
       <AsideItem text="shadcn/ui" icon={<SiShadcnui color="#fff" />} />
       <AsideItem text="Cypress" icon={<SiCypress color="#fff" />} />
-      <AsideItem text="AWS" icon={<SiAwsamplify color="#fff" />} />
+      <AsideItem text="AWS" icon={<FaAws color="#fff" />} />
       <AsideItem text="Node" icon={<LiaNodeJs color="#fff" />} />
       <AsideItem text="Express JS" icon={<SiExpress color="#fff" />} />
       <AsideItem text="RabbitMQ" icon={<SiRabbitmq color="#fff" />} />
