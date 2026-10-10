@@ -26,9 +26,26 @@
     "university": "Universidad Tecnológica de La Habana ( José Antonio Echeverria ), CUJAE",
     "career": "Ingeniero en Telecomunicaciones y Electrónica"
   },
-  "about": "Hola, soy Luis Manuel Causa Suárez, más de 2 años de experiencia en proyectos que abarcan la salud, la educación, el transporte, y la gestión de usuarios. He trabajado como Frontend y Backend implementando el desarrollo web usando JavaScript, HTML, y CSS con librerías como React y frameworks de React Native, entre otras tecnologías.",
+  "about": "Desarrollador Full-Stack & Mobile con más de 3 años de experiencia construyendo aplicaciones web y móviles de extremo a extremo. Especializado en TypeScript: frontend (React, Vite, Next.js), móvil (React Native, Expo) y backend (Node.js, NestJS) sobre microservicios y monorepos (Turborepo, pnpm). Sistemas de UI compartidos, mensajería asíncrona (RabbitMQ), PostgreSQL/Prisma y despliegue con Docker/CI. Complemento con herramientas CLI/TUI en Go y Python.",
   "skills": "Soy una persona jovial y agradable, me gusta trabajar en equipo y ayudar a otros a alcanzar sus objetivos. Tengo actitud positiva y alegre que mejoren el día de mis compañeros, me gusta ayudar a agilizar todos los procesos y evitar trabas que puedan retrasar a un equipo.",
   "experience": [
+    {
+      "position": "Frontend Developer | Mobile Developer | Backend Developer",
+      "company": "Nexolife",
+      "time": "Jornada Completa",
+      "duration": "Feb 2025 - Actualidad · 1 año 8 meses",
+      "location": "La Habana, Cuba",
+      "modality": "Remoto",
+      "url": "https://www.nexolife.com",
+      "aptitudes": [
+        "React · Vite · TypeScript",
+        "React Native · Expo",
+        "NestJS · microservicios",
+        "Monorepo (Turborepo · pnpm)",
+        "Design system (shadcn/ui · Tailwind)",
+        "Docker · CI/CD (GitHub Actions)"
+      ]
+    },
     {
       "position": "Frontend Developer",
       "company": "Avangenio",
